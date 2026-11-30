@@ -1,7 +1,9 @@
 {
-  "plugins": ["@prettier/plugin-php"],
+  "plugins": ["@prettier/plugin-php", "@prettier/plugin-xml"],
   "tabWidth": 2,
   "printWidth": 80,
   "singleQuote": false,
-  "phpVersion": "8.5"
+  "phpVersion": "8.5",
+  "xmlWhitespaceSensitivity": "ignore",
+  "xmlQuoteAttributes": "double"
 }

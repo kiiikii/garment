@@ -228,7 +228,6 @@ Do not implement unsupported transitions.
 
 The following remain UNKNOWN or UNDECIDED:
 
-- Customer name requiredness and exact validation behavior.
 - Customer phone number format.
 - Minimum order quantity.
 - Zero quantity handling for individual sizes.

@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@prettier/plugin-php": "^0.26.0",
+    "@prettier/plugin-xml": "^3.4.2"
+  }
+}
