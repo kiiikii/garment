@@ -8,7 +8,15 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
-#[Fillable(["order_number", "customer_id", "production_type", "status"])]
+#[Fillable([
+  "order_number",
+  "customer_id",
+  "production_type",
+  "status",
+  "customer_name_snapshot",
+  "customer_phone_snapshot",
+  "customer_origin_address_snapshot",
+])]
 class Order extends Model
 {
   /** */
